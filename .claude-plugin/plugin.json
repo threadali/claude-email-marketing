@@ -1,0 +1,12 @@
+{
+  "name": "inbox-ready-email",
+  "description": "Land in the inbox with Claude email marketing skills for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
+  "repository": "https://github.com/threadali/inbox-ready-email-claude-skills",
+  "license": "MIT"
+}
