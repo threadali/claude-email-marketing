@@ -1,6 +1,6 @@
 {
   "name": "inbox-ready-email",
-  "description": "Land in the inbox with Claude email marketing skills for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.",
+  "description": "Land in the inbox with Claude email marketing skills and agents for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",

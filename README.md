@@ -1,6 +1,6 @@
-# Inbox Ready · Claude Email Marketing Skills
+# Inbox Ready · Claude Email Marketing Skills and Agents
 
-Land in the inbox with Claude email marketing skills for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.
+Land in the inbox with Claude email marketing skills and agents for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.
 
 Work in progress. Not ready to install yet.
 
