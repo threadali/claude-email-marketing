@@ -9,7 +9,7 @@ metadata:
 
 Someone who reached checkout wanted the product. Something stopped them, and it is usually small. A surprise delivery cost, a doubt, a phone call. This skill builds the three recovery flows, writes each email, and keeps discounts from training shoppers to walk away.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The store platform and which triggers it offers. Checkout started, added to cart, product viewed.

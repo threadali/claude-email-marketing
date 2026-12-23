@@ -9,7 +9,7 @@ metadata:
 
 A list grows well when the offer is clear, the ask is in the right place and the first email arrives while the person still remembers signing up. This skill finds where sign ups are being lost, writes the offer and the form, and judges each source by the quality of the people it brings, not the count.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The business and what subscribers get from being on the list.

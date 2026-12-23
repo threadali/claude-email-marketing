@@ -9,7 +9,7 @@ metadata:
 
 An email cannot be taken back. A broken link, a wrong price or a missing unsubscribe link reaches everyone at once. This skill runs a linter over the HTML for the mistakes a machine can catch, then walks the checks only a person can make, and holds the send until both are done.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The email as an HTML file, plus its subject line and preview text.

@@ -9,7 +9,7 @@ metadata:
 
 A new user does not need seven emails about features. They need to reach the first moment the product is useful, and each email should move them one step toward it. This skill builds the sequence around what the user has done, not around the calendar.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The product and who signs up.

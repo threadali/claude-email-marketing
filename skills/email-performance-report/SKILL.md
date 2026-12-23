@@ -9,7 +9,7 @@ metadata:
 
 Email dashboards lead with open rate, which is the least reliable number on the page. This skill reads results in an order that keeps you honest. Health first, then clicks and sales, each compared with your own history, and it ends with decisions.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The period, and the period to compare it with.

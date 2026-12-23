@@ -9,7 +9,7 @@ metadata:
 
 Three DNS records decide whether a mailbox provider believes an email came from you. This skill reads the ones a domain has, says what is wrong in plain words, writes the exact records to add, and moves the DMARC policy up without blocking real mail.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The domain in the From address, and whether marketing mail uses a subdomain.

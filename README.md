@@ -267,7 +267,7 @@ All sets install the same way and work together. The hub that lists them all is 
 
 ## Why I built this
 
-I run an SEO and marketing agency. The email problems clients bring us are rarely about clever copy. Mail does not arrive, nobody has cleaned the list in years and the flows were never built. These are the checks and plans my team works through, in that order. I wanted Claude to work the same way and to say plainly when it has not seen something.
+I run an SEO and marketing agency. The email problems clients bring us are rarely about clever copy. Mail does not arrive, nobody has cleaned the list in years and the flows were never built. This set works through the checks and plans in that order. I wanted Claude to do the same every time and to say plainly when it has not seen something.
 
 ## Contributing
 

@@ -9,7 +9,7 @@ metadata:
 
 Sending everything to everyone is why lists go quiet. Segments fix that only when each one gets something different. This skill builds a small set of segments from data you already have, defines each one exactly, and says what each should receive.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The business and how often it emails.

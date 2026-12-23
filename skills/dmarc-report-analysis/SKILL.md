@@ -9,7 +9,7 @@ metadata:
 
 DMARC reports are XML files nobody wants to read. They hold the one thing you need before tightening a policy, which is the full list of servers sending mail as your domain. This skill turns the files into a table, names each source, and says whether the next policy step is safe.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The domain and its DMARC record today.

@@ -9,7 +9,7 @@ metadata:
 
 People keep reading a newsletter that tells them something they did not know or what to do about it, every time, in the same place. This skill sets the format once and then writes each issue from the material you supply, with no intro, no filler and a source for every claim.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. Who reads it and what they do.

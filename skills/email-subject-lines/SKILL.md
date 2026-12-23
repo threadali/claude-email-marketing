@@ -9,7 +9,7 @@ metadata:
 
 The subject line makes one promise and the email keeps it. Lines that trick people into opening win the open and lose the reader. This skill writes ten honest options from different angles, pairs each with preview text, checks the lengths and picks two to test.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The email itself, or its one job and main point.
