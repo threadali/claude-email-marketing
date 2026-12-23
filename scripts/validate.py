@@ -249,7 +249,8 @@ def check_scripts(run_them):
             w.writerows([["a@example.com", "2026-01-10"], ["A@example.com", ""], ["b@gmial.com", ""], ["bad@@example.com", ""],
                          ["info@example.org", "2025-01-01"], ["c@example.net", ""]])
         expect("list_check", run("skills/email-list-hygiene/scripts/list_check.py", people, "--last-engaged-column", "Last Open",
-               "--today", "2026-01-15"), 0, "Safe to keep              3 (50.0%)")
+               "--today", "2026-01-15", "--keep-test-domains"), 0, "Safe to keep              3 (50.0%)")
+        expect("list_check test domains", run("skills/email-list-hygiene/scripts/list_check.py", people), 0, "test domain             4")
         warm = "skills/email-warmup/scripts/warmup_schedule.py"
         expect("warmup_schedule", run(warm, "--target", "40000"), 0, "Length                15 days")
         expect("warmup_schedule bad growth", run(warm, "--target", "40000", "--growth", "3"), 2, "between 1.1 and 2.0")

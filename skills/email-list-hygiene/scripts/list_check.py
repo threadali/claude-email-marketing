@@ -9,7 +9,8 @@ and, when you name a date column, how long ago each contact last engaged.
     python list_check.py subscribers.csv --email-column Email --last-engaged-column "Last Open" --today 2026-01-15
     python list_check.py subscribers.csv --write-clean clean.csv --write-removed removed.csv
 
-It does not test whether a mailbox exists. Only a send or a verification service can tell you that.
+With a date column, the clean file gets an extra "engagement" column, so you can filter it in a
+spreadsheet or in your email tool. It does not test whether a mailbox exists. Only a send or a verification service can tell you that.
 Exit code 0 means the file was read, 2 means it could not be.
 """
 import argparse
@@ -33,6 +34,8 @@ TYPOS = {"gmial.com": "gmail.com", "gmai.com": "gmail.com", "gamil.com": "gmail.
          "yahooo.com": "yahoo.com", "yahoo.con": "yahoo.com", "yhoo.com": "yahoo.com",
          "outlok.com": "outlook.com", "outloo.com": "outlook.com", "outlook.con": "outlook.com",
          "icloud.con": "icloud.com", "iclould.com": "icloud.com", "icoud.com": "icloud.com"}
+RESERVED = ("example.com", "example.org", "example.net", "localhost")
+RESERVED_ENDINGS = (".example.com", ".example.org", ".example.net", ".test", ".example", ".invalid", ".localhost")
 PROVIDERS = [
     ("Gmail", ("gmail.com", "googlemail.com")),
     ("Microsoft", ("outlook.", "hotmail.", "live.", "msn.com")),
@@ -86,6 +89,7 @@ def main():
     parser.add_argument("--email-column", help="name of the email column (found by itself when it contains 'email')")
     parser.add_argument("--last-engaged-column", help="column with the date of the last open, click or purchase")
     parser.add_argument("--today", help="date to count from as YYYY-MM-DD (default is today)")
+    parser.add_argument("--keep-test-domains", action="store_true", help="keep addresses at example.com and other reserved test domains (for trying the script on made up data)")
     parser.add_argument("--write-clean", help="write the rows that are safe to keep to this CSV")
     parser.add_argument("--write-removed", help="write the removed rows and the reason to this CSV")
     args = parser.parse_args()
@@ -152,6 +156,8 @@ def main():
                 typo_counts[(domain, TYPOS[domain])] += 1
             elif domain in DISPOSABLE:
                 reason = "throwaway domain"
+            elif not args.keep_test_domains and (domain in RESERVED or domain.endswith(RESERVED_ENDINGS)):
+                reason = "test domain"
         if reason:
             reasons[reason] += 1
             removed.append((row, reason))
@@ -165,8 +171,10 @@ def main():
         if date_col:
             when = parse_date(row.get(date_col) or "")
             if when is None:
+                label = "never"
                 buckets["never"] += 1
             elif when == "unreadable":
+                label = "date not readable"
                 unreadable_dates += 1
             else:
                 age = (today - when).days
@@ -176,6 +184,8 @@ def main():
                         label = name
                         break
                 buckets[label] += 1
+            row = dict(row)
+            row["engagement"] = label
         clean.append(row)
 
     total = len(rows)
@@ -188,7 +198,7 @@ def main():
     print("Rows read                 %s (email column '%s')" % (format(total, ","), email_col))
     print("Safe to keep              %s (%s)" % (format(kept, ","), pct(kept, total)))
     print("Remove before sending     %s (%s)" % (format(total - kept, ","), pct(total - kept, total)))
-    for name in ("empty", "bad syntax", "duplicate", "likely typo", "throwaway domain"):
+    for name in ("empty", "bad syntax", "duplicate", "likely typo", "throwaway domain", "test domain"):
         if reasons[name]:
             print("  %-23s %s" % (name, format(reasons[name], ",")))
     if bad_examples:
@@ -224,7 +234,7 @@ def main():
 
     if args.write_clean:
         with open(args.write_clean, "w", newline="", encoding="utf-8") as out:
-            writer = csv.DictWriter(out, fieldnames=fields, extrasaction="ignore")
+            writer = csv.DictWriter(out, fieldnames=fields + (["engagement"] if date_col else []), extrasaction="ignore")
             writer.writeheader()
             writer.writerows(clean)
         print("Wrote %s rows to %s" % (format(kept, ","), args.write_clean))

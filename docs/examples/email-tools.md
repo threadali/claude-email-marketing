@@ -60,41 +60,42 @@ Verdict               1,405 messages from 2 sources fail DMARC.
 
 ## List check
 
-A made up subscriber export of 4,349 rows.
+A made up subscriber export of 4,368 rows.
 
 ```
 $ python skills/email-list-hygiene/scripts/list_check.py subscribers.csv --last-engaged-column "Last Open" --today 2026-01-15
 Email list check for subscribers.csv
-Rows read                 4,349 (email column 'Email')
-Safe to keep              4,224 (97.1%)
-Remove before sending     125 (2.9%)
+Rows read                 4,368 (email column 'Email')
+Safe to keep              4,224 (96.7%)
+Remove before sending     144 (3.3%)
   empty                   4
   bad syntax              8
   duplicate               61
   likely typo             38
   throwaway domain        14
-  bad syntax examples     tom@example | mary@@example.com | jo hn@example.com | ann@.example.com | @example.org
+  test domain             19
+  bad syntax examples     mary@@example.com | tom@example | @example.org | kim@example..com | lee@
   typo gmial.com          23, probably gmail.com (ask the person, do not rewrite it yourself)
   typo hotmial.com        9, probably hotmail.com (ask the person, do not rewrite it yourself)
   typo yahooo.com         6, probably yahoo.com (ask the person, do not rewrite it yourself)
 Role addresses kept       24 (0.6%). Shared inboxes such as info@ complain more. Suppress or watch them
 
 Mailbox providers in the kept list
-  Gmail                   2,259 (53.5%)
-  Other domains           710 (16.8%)
-  Microsoft               584 (13.8%)
-  Yahoo and AOL           432 (10.2%)
-  Apple                   239 (5.7%)
-  top domains             gmail.com 2,259, yahoo.com 366, outlook.com 335, example.com 261, hotmail.com 249
+  Gmail                   2,235 (52.9%)
+  Other domains           699 (16.5%)
+  Microsoft               620 (14.7%)
+  Yahoo and AOL           446 (10.6%)
+  Apple                   224 (5.3%)
+  top domains             gmail.com 2,235, yahoo.com 368, outlook.com 348, hotmail.com 272, icloud.com 224
 
 Last engaged (column 'Last Open', counted from 2026-01-15)
-  0 to 30 days            1,613 (38.2%)
-  31 to 90 days           846 (20.0%)
-  91 to 180 days          544 (12.9%)
-  181 to 365 days         506 (12.0%)
-  over 365 days           427 (10.1%)
-  never                   288 (6.8%)
-Sunset candidates         1,221 (28.9%) have not engaged in 180 days or ever. Send them a last
+  0 to 30 days            1,653 (39.1%)
+  31 to 90 days           806 (19.1%)
+  91 to 180 days          539 (12.8%)
+  181 to 365 days         517 (12.2%)
+  over 365 days           410 (9.7%)
+  never                   299 (7.1%)
+Sunset candidates         1,226 (29.0%) have not engaged in 180 days or ever. Send them a last
                           win back series, then stop mailing the ones who stay silent.
 
 Not checked               whether each mailbox exists, spam traps, and consent. This is a syntax and
