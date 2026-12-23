@@ -1,6 +1,6 @@
 ---
 name: email-list-hygiene
-description: Clean an email list and keep it clean, with bounce and complaint handling, a sunset policy for people who stopped engaging, a plan for old lists, and a script that checks a CSV export for bad addresses, duplicates, typos, role accounts and inactive contacts. Use when asked to clean, scrub, verify or validate an email list, reduce bounces, write a sunset policy, decide when to remove inactive subscribers, handle an old or imported list, check a list before sending, avoid spam traps, or decide whether a bought list can be used. Run the script when a file is supplied.
+description: Clean an email subscriber list and keep it clean, with bounce and complaint handling, a sunset policy for people who stopped engaging, a plan for old lists, and a script that checks a CSV export for bad addresses, duplicates, typos, role accounts and inactive contacts. Use when asked to clean, scrub, verify or validate an email list, reduce bounces, write a sunset policy, decide what to do with subscribers who never open and when to remove them, handle an old or imported list, check a list before sending, avoid spam traps, or decide whether a bought list can be used. Covers email lists only, not general CRM or contact data cleanup. Run the script when a file is supplied.
 metadata:
   version: 1.0.0
 ---
@@ -68,7 +68,7 @@ Remove before sending     125 (2.9%)
   duplicate               61
   likely typo             38
   throwaway domain        14
-  bad syntax examples     tom@example | mary@@example.com | jo hn@example.com | ann@-example.com | @example.org
+  bad syntax examples     tom@example | mary@@example.com | jo hn@example.com | ann@.example.com | @example.org
   typo gmial.com          23, probably gmail.com (ask the person, do not rewrite it yourself)
   typo hotmial.com        9, probably hotmail.com (ask the person, do not rewrite it yourself)
   typo yahooo.com         6, probably yahoo.com (ask the person, do not rewrite it yourself)

@@ -3,7 +3,7 @@
   "should_trigger": [
     "why are my emails going to spam",
     "our opens and clicks fell by half on every send this month, can you audit our deliverability",
-    "Gmail is blocking our emails with a 550 5.7.26 error",
+    "Gmail keeps deferring our newsletter with a 421 rate limited message, what do we do",
     "can you check our email deliverability before the Black Friday send",
     "newsletters land in junk in Outlook but fine in Gmail, what is wrong"
   ],

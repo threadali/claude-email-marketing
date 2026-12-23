@@ -1,6 +1,6 @@
 ---
 name: win-back-emails
-description: Write win back and re engagement emails for subscribers who stopped clicking and customers who stopped buying, and decide who gets them, how many, and when to stop mailing for good. Use when asked for a win back email or campaign, a re engagement email series, how to wake up inactive, dormant or dead subscribers, a lapsed customer email, a we miss you email, a last chance before we unsubscribe you email, or what to do with people who have not opened in months.
+description: Write win back and re engagement emails for subscribers who stopped clicking and customers who stopped buying, and decide who gets them, how many, and when to stop mailing for good. Use when asked for a win back email or campaign, a re engagement email series, how to wake up inactive, dormant or dead subscribers, a lapsed customer email, a we miss you email, a last chance before we unsubscribe you email, or emails to send to people who have not opened in months. For the rule on when to stop mailing inactive people, see email-list-hygiene.
 metadata:
   version: 1.0.0
 ---

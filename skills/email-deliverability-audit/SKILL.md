@@ -1,6 +1,6 @@
 ---
 name: email-deliverability-audit
-description: Find out why emails go to spam and return the fixes in order, across authentication, the Gmail, Yahoo and Outlook bulk sender rules, list quality, sender reputation, sending pattern and content. Use when asked why emails are going to spam or junk, for an email deliverability audit or checkup, why opens or clicks fell across every send, why bounces or spam complaints rose, why Gmail, Outlook or Yahoo blocks or defers mail, what a bounce message means, how to check sender reputation or inbox placement, or for a check before a big send.
+description: Find out why emails go to spam and return the fixes in order, across authentication, the Gmail, Yahoo and Outlook bulk sender rules, list quality, sender reputation, sending pattern and content. Use when asked why emails are going to spam or junk, for an email deliverability audit or checkup, why opens or clicks fell across every send, why bounces or spam complaints rose, why Gmail, Outlook or Yahoo defers, rate limits or blocks mail, what a bounce message means, how to check sender reputation or inbox placement, or for a check before a big send.
 metadata:
   version: 1.0.0
 ---

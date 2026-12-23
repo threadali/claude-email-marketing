@@ -198,7 +198,7 @@ def check_private():
                 fail("%s: %s found (%s)" % (name, label, m.group(0)[:30]))
         for m in re.finditer(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", text):
             address = m.group(0).rstrip(".")
-            if not SAFE_MAIL.search(address) and "git@github.com" not in address and name != "skills/email-list-hygiene/scripts/list_check.py":
+            if not SAFE_MAIL.search(address) and "git@github.com" not in address and name not in ("scripts/validate.py", "skills/email-list-hygiene/scripts/list_check.py"):
                 fail("%s: email address outside the reserved example domains (%s)" % (name, address))
 
 

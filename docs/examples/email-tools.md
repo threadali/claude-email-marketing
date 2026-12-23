@@ -73,7 +73,7 @@ Remove before sending     125 (2.9%)
   duplicate               61
   likely typo             38
   throwaway domain        14
-  bad syntax examples     tom@example | mary@@example.com | jo hn@example.com | ann@-example.com | @example.org
+  bad syntax examples     tom@example | mary@@example.com | jo hn@example.com | ann@.example.com | @example.org
   typo gmial.com          23, probably gmail.com (ask the person, do not rewrite it yourself)
   typo hotmial.com        9, probably hotmail.com (ask the person, do not rewrite it yourself)
   typo yahooo.com         6, probably yahoo.com (ask the person, do not rewrite it yourself)

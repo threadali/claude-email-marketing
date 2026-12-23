@@ -1,6 +1,6 @@
 ---
 name: spf-dkim-dmarc
-description: Set up, check and fix SPF, DKIM and DMARC for a sending domain, with a checker script that reads the live DNS records and a safe path from p=none to p=reject. Use when asked to set up SPF, DKIM or DMARC, check a domain's email authentication or email DNS records, fix an SPF permerror or too many DNS lookups, find a DKIM selector, fix DMARC alignment, meet the Gmail, Yahoo or Outlook bulk sender requirements, stop someone spoofing a domain, add BIMI, or when a new email tool asks for DNS records. Run the checker even when the records look simple.
+description: Set up, check and fix SPF, DKIM and DMARC for a sending domain, with a checker script that reads the live DNS records and a safe path from p=none to p=reject. Use when asked to set up SPF, DKIM or DMARC, check a domain's email authentication or email DNS records, fix an SPF permerror or too many DNS lookups, find a DKIM selector, fix DMARC alignment, meet the Gmail, Yahoo or Outlook bulk sender requirements, fix a bounce that says the sender is not authenticated such as 550 5.7.26 or 550 5.7.515, stop someone spoofing a domain, add BIMI, or when a new email tool asks for DNS records. Run the checker even when the records look simple.
 metadata:
   version: 1.0.0
 ---

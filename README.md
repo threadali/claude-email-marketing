@@ -271,7 +271,7 @@ I run an SEO and marketing agency. The email problems clients bring us are rarel
 
 ## Contributing
 
-Ideas and fixes are welcome as issues or pull requests. Run `python scripts/validate.py --run` before you send one. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories.
+Ideas and fixes are welcome as issues or pull requests. Run `python scripts/validate.py --run` before you send one. Each skill keeps one graded test case in `evals/evals.json` and the phrases that should and should not load it in `evals/triggers.json`, and `scripts/check_triggers.py` checks those phrases against the descriptions. Please follow the [Contributor Covenant](https://www.contributor-covenant.org/). Report security problems privately through GitHub security advisories.
 
 ## Credits
 

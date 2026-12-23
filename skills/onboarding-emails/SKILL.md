@@ -1,6 +1,6 @@
 ---
 name: onboarding-emails
-description: Write onboarding and trial emails for a SaaS product or app that get new users to their first moment of value and then to a paid plan, triggered by what each user has and has not done. Use when asked for onboarding emails, a SaaS onboarding email sequence, trial emails, activation emails, a trial ending or upgrade email, emails for users who signed up and never came back, or to raise activation or trial to paid conversion with email.
+description: Write onboarding and trial emails for a SaaS product or app that get new users to their first moment of value and then to a paid plan, triggered by what each user has and has not done. Use when asked for onboarding emails, a SaaS onboarding email sequence, trial emails, activation emails, a trial ending or upgrade email, emails for users who signed up and never came back, or to raise activation or trial to paid conversion with email. Covers emails only, not screens or text inside the product.
 metadata:
   version: 1.0.0
 ---

@@ -4,7 +4,7 @@
     "set up SPF DKIM and DMARC for example.com",
     "check the email DNS records for our sending domain",
     "I get SPF permerror too many DNS lookups",
-    "what DMARC record should I publish",
+    "Gmail bounces our mail with 550 5.7.26 unauthenticated sender",
     "our email tool asks me to add CNAME records for authentication, help"
   ],
   "should_not_trigger": [
