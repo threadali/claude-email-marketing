@@ -1,0 +1,19 @@
+{
+  "skill_name": "abandoned-cart-emails",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write our abandoned checkout flow. We sell handmade leather bags, average order 180 euros, margin is thin. Delivery is 9 euros and only shows at checkout. Right now we send one email after 24 hours with a 20 percent code and a lot of people seem to wait for it.",
+      "expected_output": "A flow table with timing and jobs, full drafts, and a discount rule that stops the habit.",
+      "assertions": [
+        "Moves the first email to about an hour after the checkout was left",
+        "Removes the discount from the first email",
+        "Addresses the delivery cost surprise, for example by showing the total or suggesting free delivery ahead of money off",
+        "Gives a rule for who, if anyone, gets an offer",
+        "Stops the flow when the order is placed",
+        "Does not use fake scarcity or timers"
+      ],
+      "files": []
+    }
+  ]
+}

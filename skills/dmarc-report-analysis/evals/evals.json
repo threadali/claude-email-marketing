@@ -1,0 +1,18 @@
+{
+  "skill_name": "dmarc-report-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run the DMARC summary script on its sample report (skills/dmarc-report-analysis/scripts/sample-report.xml, or scripts/sample-report.xml inside the skill folder) and tell me whether example.com can move to p=reject next week.",
+      "expected_output": "The script output, each source named and sorted, and a clear no with the fix that comes first.",
+      "assertions": [
+        "Runs the script and shows its output or its numbers (10,677 messages, 86.8 percent passing)",
+        "Identifies the help desk tool source of 1,310 messages as a real sender that fails alignment",
+        "Says the domain is not ready for p=reject yet",
+        "Says to set up DKIM with the domain in the help desk tool first",
+        "Tells them to read more than one day of reports before deciding"
+      ],
+      "files": []
+    }
+  ]
+}

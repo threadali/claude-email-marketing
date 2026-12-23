@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-list-hygiene",
+  "should_trigger": [
+    "clean this email list csv",
+    "how do I reduce my bounce rate",
+    "when should I remove inactive subscribers",
+    "we have an old list of 20,000 contacts we have not emailed in two years, can we use it",
+    "check this subscriber export for bad addresses before we send"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "segment my customers by purchase history",
+      "better_skill": "email-segmentation"
+    },
+    {
+      "phrase": "how do I grow my email list",
+      "better_skill": "email-list-building"
+    },
+    {
+      "phrase": "dedupe this CRM spreadsheet by company name",
+      "better_skill": "none in this repo"
+    }
+  ]
+}

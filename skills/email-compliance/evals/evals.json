@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-compliance",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a UK shop with customers in the UK, Germany and the US. Our checkout has a box that is ticked by default saying 'send me offers'. Our unsubscribe link goes to a login page. The footer has our name but no address. We also email everyone who entered a prize draw at a trade show last year. Is this OK?",
+      "expected_output": "Gaps ranked by risk, corrected consent wording and footer, and questions for a lawyer. States it is not legal advice.",
+      "assertions": [
+        "Says the box ticked by default is not valid consent in the UK and EU",
+        "Says an unsubscribe that needs a login must be replaced by a one or two step link",
+        "Says a postal address is needed in the footer for US readers",
+        "Questions the prize draw list and asks what entrants were told",
+        "Mentions the one click unsubscribe header for Gmail and Yahoo or the two day honour time",
+        "States that it is not legal advice"
+      ],
+      "files": []
+    }
+  ]
+}

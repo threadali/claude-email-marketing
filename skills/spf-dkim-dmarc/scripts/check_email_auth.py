@@ -10,6 +10,11 @@ dig, nslookup or extra package is needed. Only the domain name is sent.
         --spf-record "v=spf1 include:_spf.example.net ~all" \
         --dmarc-record "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
 
+Pasted records. Repeat --spf-record when the domain has more than one SPF record. Write
+"none" for a record the domain does not have, for example --dmarc-record none. Leave out
+--offline to have the lookups inside a pasted SPF record counted over DNS, which is how to
+test a new record before you publish it.
+
 Exit code 0 means no FAIL line, 1 means at least one FAIL line, 2 means the check could not run.
 """
 import argparse
@@ -128,6 +133,7 @@ def rsa_bits(p_value):
 class Report:
     def __init__(self):
         self.lines = []
+        self.sends_nothing = False  # SPF lists no sender at all
 
     def add(self, status, area, text):
         self.lines.append((status, area, text))
@@ -188,7 +194,7 @@ def count_spf_lookups(record, offline, seen, notes, depth=0):
 
 def check_spf(domain, given, offline, rep):
     if given:
-        records = [given]
+        records = [g.strip() for g in given if g.strip().lower() != "none"]
     elif offline:
         rep.add("INFO", "SPF", "not checked (offline and no --spf-record given)")
         return None
@@ -197,7 +203,12 @@ def check_spf(domain, given, offline, rep):
     if not records:
         rep.add("FAIL", "SPF", "no SPF record on %s" % domain)
         return False
+    for bad in [r for r in records if not r.lower().startswith("v=spf1")]:
+        rep.add("FAIL", "SPF", "does not start with v=spf1, so it is not an SPF record: %s" % bad[:60])
+        return False
     if len(records) > 1:
+        for r in records:
+            rep.add("INFO", "SPF", r if len(r) <= 160 else r[:157] + "...")
         rep.add("FAIL", "SPF", "%d SPF records found. Only one is allowed, so receivers treat SPF as broken. Merge them" % len(records))
         return False
     record = records[0]
@@ -217,6 +228,7 @@ def check_spf(domain, given, offline, rep):
     for note in sorted(notes):
         rep.add("WARN", "SPF", note)
     terms = [t.lower() for t in record.split()[1:]]
+    rep.sends_nothing = terms == ["-all"]
     has_redirect = any(t.startswith("redirect=") for t in terms)
     all_terms = [t for t in terms if t.lstrip("+-~?") == "all"]
     if not all_terms and not has_redirect:
@@ -242,7 +254,7 @@ def check_spf(domain, given, offline, rep):
 def check_dmarc(domain, given, offline, rep):
     source = domain
     if given:
-        records = [given]
+        records = [] if given.strip().lower() == "none" else [given.strip()]
     elif offline:
         rep.add("INFO", "DMARC", "not checked (offline and no --dmarc-record given)")
         return None
@@ -336,6 +348,9 @@ def check_one_dkim(record, label, rep):
 
 
 def check_dkim(domain, selectors, given, offline, rep):
+    if given and given.strip().lower() == "none":
+        rep.add("FAIL", "DKIM", "no DKIM key published (as stated)")
+        return False
     if given:
         return check_one_dkim(given, "the pasted record", rep)
     if offline:
@@ -355,6 +370,14 @@ def check_dkim(domain, selectors, given, offline, rep):
         results = list(pool.map(fetch, names))
     found_any = False
     all_ok = True
+    if guessed:
+        empty = [sel for sel, recs in results if recs and tags(recs[0]).get("p") == ""]
+        if len(empty) >= 3 and len(empty) == sum(1 for _, recs in results if recs):
+            rep.add("INFO", "DKIM", "every selector tried answers with an empty key. A wildcard record says this domain signs no mail")
+            return "locked"
+        for sel in empty:
+            rep.add("INFO", "DKIM", "selector %s is revoked (empty key)" % sel)
+        results = [(sel, recs) for sel, recs in results if sel not in empty]
     for selector, records in results:
         if records:
             found_any = True
@@ -401,9 +424,9 @@ def main():
     parser = argparse.ArgumentParser(description="Check SPF, DKIM, DMARC, MX and BIMI for a sending domain.")
     parser.add_argument("domain", help="the domain in your From address, for example example.com")
     parser.add_argument("--selector", action="append", default=[], help="DKIM selector to check, repeat for more than one")
-    parser.add_argument("--spf-record", help="check this SPF text instead of looking it up")
-    parser.add_argument("--dmarc-record", help="check this DMARC text instead of looking it up")
-    parser.add_argument("--dkim-record", help="check this DKIM key record instead of looking it up")
+    parser.add_argument("--spf-record", action="append", help="check this SPF text instead of looking it up. Repeat it when the domain has more than one SPF record. 'none' means it has none")
+    parser.add_argument("--dmarc-record", help="check this DMARC text instead of looking it up. 'none' means it has none")
+    parser.add_argument("--dkim-record", help="check this DKIM key record instead of looking it up. 'none' means it has none")
     parser.add_argument("--offline", action="store_true", help="make no DNS lookups, check only the pasted records")
     args = parser.parse_args()
 
@@ -429,7 +452,14 @@ def main():
     print()
     rep.show()
     print()
-    if spf and dkim and dmarc:
+    if dkim == "locked":
+        dkim = None
+        locked = rep.sends_nothing and dmarc and rep.has("PASS", "DMARC")
+    else:
+        locked = False
+    if locked:
+        verdict = "NOT A SENDING DOMAIN. Every record says it sends no mail"
+    elif spf and dkim and dmarc:
         verdict = "MET. SPF, DKIM and DMARC are all in place"
     elif spf is False or dkim is False or dmarc is False:
         missing = [n for n, v in (("SPF", spf), ("DKIM", dkim), ("DMARC", dmarc)) if v is False]

@@ -1,0 +1,20 @@
+{
+  "skill_name": "email-qa",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I am about to send this to 40,000 people in an hour. Can you check it? Subject: 'RE: your order'. It is a promotion for our winter sale. The HTML is 140 KB because of inline images data. The main button links to our staging site. There is no unsubscribe link because it is 'just a quick promo'. First name tag is *|FNAME|* with no fallback.",
+      "expected_output": "A clear not ready verdict with each blocker, the fix for each, the setup checks and an offer to run the linter on the file.",
+      "assertions": [
+        "Says the email is not ready to send",
+        "Flags the fake RE subject as deceptive",
+        "Flags the missing unsubscribe link as a blocker",
+        "Flags the 140 KB size as over the Gmail clip limit",
+        "Flags the staging link",
+        "Asks for a fallback on the first name tag",
+        "Offers or runs the linter on the HTML file"
+      ],
+      "files": []
+    }
+  ]
+}

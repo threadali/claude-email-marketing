@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-copywriting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Rewrite this email. Subject: 'HUGE NEWS!!! You Won't Believe What's Coming'. Body: 'Dear Valued Customer, I hope this email finds you well. We are thrilled and excited to announce that our revolutionary, innovative, game changing new yoga mat is finally here! Don't miss out on this amazing opportunity. Click here to learn more.' Facts: the mat is called Grip One, it is 5 mm thick, made from natural rubber, costs 68 dollars, ships from 3 June. It goes to past customers.",
+      "expected_output": "A rewritten email with one job, the facts in, the filler out, a clear button, plus one alternative first line and a note on what was cut.",
+      "assertions": [
+        "The first line says the news plainly",
+        "Uses the supplied facts and invents no reviews, discounts or deadlines",
+        "Removes the empty opener and the stacked adjectives",
+        "Has one call to action whose text says what happens",
+        "The subject line is plain and not all capitals",
+        "Notes what was cut or lists placeholders"
+      ],
+      "files": []
+    }
+  ]
+}

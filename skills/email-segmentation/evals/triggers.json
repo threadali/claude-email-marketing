@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-segmentation",
+  "should_trigger": [
+    "how should I segment my email list",
+    "run an RFM analysis on this orders export",
+    "who are my VIP customers",
+    "who should I leave out of the sale email",
+    "how do I personalise emails beyond the first name"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "segment my website traffic in GA4",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "remove subscribers with invalid addresses",
+      "better_skill": "email-list-hygiene"
+    },
+    {
+      "phrase": "which email flows should I build first",
+      "better_skill": "email-marketing-plan"
+    }
+  ]
+}

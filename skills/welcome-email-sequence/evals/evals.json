@@ -1,0 +1,19 @@
+{
+  "skill_name": "welcome-email-sequence",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the welcome sequence for a skincare brand called Calm Skin. People sign up through a popup that promises 15 percent off the first order. Products are 25 to 60 dollars. We have 1,900 reviews averaging 4.7 and a founder who started the brand because of her own eczema.",
+      "expected_output": "A sequence table and a full draft of each email with subject and preview text, exits and what to measure.",
+      "assertions": [
+        "Email 1 delivers the 15 percent code at once",
+        "Gives a table with timing and one job per email",
+        "Uses the founder story and the reviews as proof without inventing other numbers",
+        "Writes a subject line and preview text for every email",
+        "Includes an exit rule when the subscriber buys",
+        "Marks unknown facts, such as the code's end date, as placeholders"
+      ],
+      "files": []
+    }
+  ]
+}

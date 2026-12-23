@@ -1,0 +1,24 @@
+{
+  "skill_name": "win-back-emails",
+  "should_trigger": [
+    "write a win back campaign for lapsed customers",
+    "re engagement emails for inactive subscribers",
+    "write a we miss you email",
+    "what do I do with subscribers who have not opened in six months",
+    "last chance email before we remove people from the list"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "remove invalid addresses from my list",
+      "better_skill": "email-list-hygiene"
+    },
+    {
+      "phrase": "design the cancel screens in our app to reduce churn",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "reminder for people who left items in their cart",
+      "better_skill": "abandoned-cart-emails"
+    }
+  ]
+}

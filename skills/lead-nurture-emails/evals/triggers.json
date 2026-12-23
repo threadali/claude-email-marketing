@@ -1,0 +1,24 @@
+{
+  "skill_name": "lead-nurture-emails",
+  "should_trigger": [
+    "write a lead nurture sequence for our B2B software",
+    "drip campaign for leads who downloaded our ebook",
+    "follow up emails after a webinar",
+    "emails to warm up leads before the sales call",
+    "long term nurture for leads who are not ready to buy"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold email to a prospect who has never heard of us",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "welcome series for my online store",
+      "better_skill": "welcome-email-sequence"
+    },
+    {
+      "phrase": "onboarding emails for trial users",
+      "better_skill": "onboarding-emails"
+    }
+  ]
+}

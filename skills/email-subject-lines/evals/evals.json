@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-subject-lines",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Give me subject lines for an email to past customers of a bookshop. The email says our autumn reading list is out, 12 novels picked by the staff, and orders over 30 pounds get free delivery until Sunday 19 October.",
+      "expected_output": "A table of ten subject lines from different angles with character counts and preview text, a pick of two and a test plan.",
+      "assertions": [
+        "Gives about ten options that use clearly different angles",
+        "Shows a character count for each",
+        "Pairs each subject with preview text that does not repeat it",
+        "Uses only the real deadline and facts supplied",
+        "Picks two to test and says to judge on clicks, not opens",
+        "Contains no fake reply prefixes or all capital subjects"
+      ],
+      "files": []
+    }
+  ]
+}

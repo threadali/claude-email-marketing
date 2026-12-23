@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-list-building",
+  "should_trigger": [
+    "how do I grow my email list",
+    "newsletter popup ideas",
+    "lead magnet ideas for an accounting firm",
+    "should I use double opt in on my sign up form",
+    "how do I collect emails in my shop"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "can we use a list we bought",
+      "better_skill": "email-list-hygiene"
+    },
+    {
+      "phrase": "write the welcome email people get after signing up",
+      "better_skill": "welcome-email-sequence"
+    },
+    {
+      "phrase": "how do I get more Instagram followers",
+      "better_skill": "none in this repo"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "spf-dkim-dmarc",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check these records for stride.example and tell me what to fix. SPF is: v=spf1 include:_spf.google.com include:servers.mcsv.net include:sendgrid.net include:spf.protection.outlook.com include:mail.zendesk.com a mx +all . We also have a second TXT record: v=spf1 include:amazonses.com ~all . DMARC is: v=DMARC1; p=none . We have no network access here, so work from the pasted text.",
+      "expected_output": "A status table, the exact corrected records and a rollout plan, using the checker in offline mode.",
+      "assertions": [
+        "Runs or shows the checker in offline mode with the pasted records, or clearly applies its rules",
+        "Flags the two SPF records as invalid and merges them into one",
+        "Flags +all as dangerous and replaces it with ~all or -all",
+        "Warns about the 10 DNS lookup limit",
+        "Says the DMARC record has no rua address and adds one",
+        "Gives the corrected records as exact text and does not move straight to p=reject"
+      ],
+      "files": []
+    }
+  ]
+}

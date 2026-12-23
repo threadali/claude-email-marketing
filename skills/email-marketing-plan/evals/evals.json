@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-marketing-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I run a Shopify store selling specialty coffee, about 600 orders a month and 11,000 subscribers. Right now we only send a campaign when there is a sale, maybe once a month, and the only automation is the default abandoned checkout email. I have about four hours a week for email. Where do I start?",
+      "expected_output": "A lifecycle map with status, a build order with reasons, a 90 day plan fitted to four hours a week and the numbers to watch.",
+      "assertions": [
+        "Puts a welcome flow and a better abandoned checkout flow near the top of the build order",
+        "Includes a post purchase or reorder flow, since coffee is bought again",
+        "Fits the plan to four hours a week instead of listing everything",
+        "Sets a regular campaign rhythm instead of sale only sends",
+        "Names the numbers to watch, with clicks and revenue per recipient ahead of opens",
+        "Does not promise a revenue figure"
+      ],
+      "files": []
+    }
+  ]
+}

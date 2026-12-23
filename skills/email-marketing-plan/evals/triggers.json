@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-marketing-plan",
+  "should_trigger": [
+    "create an email marketing strategy for my Shopify store",
+    "which email flows should I set up first",
+    "how often should I email my list",
+    "plan our email calendar for next quarter",
+    "we just started with Klaviyo, where do we begin"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the abandoned cart emails",
+      "better_skill": "abandoned-cart-emails"
+    },
+    {
+      "phrase": "plan our social media calendar",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "analyse last month's campaign results",
+      "better_skill": "email-performance-report"
+    }
+  ]
+}

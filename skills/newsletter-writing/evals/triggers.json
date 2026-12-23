@@ -1,0 +1,24 @@
+{
+  "skill_name": "newsletter-writing",
+  "should_trigger": [
+    "write this week's newsletter from these links",
+    "help me plan the format of our company newsletter",
+    "turn these three blog posts into a newsletter issue",
+    "review my newsletter draft, it feels too long",
+    "I want to start a weekly newsletter, how should I structure it"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how do I get more newsletter subscribers",
+      "better_skill": "email-list-building"
+    },
+    {
+      "phrase": "write a blog post about our product launch",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "ten subject lines for this week's newsletter",
+      "better_skill": "email-subject-lines"
+    }
+  ]
+}

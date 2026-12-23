@@ -1,0 +1,24 @@
+{
+  "skill_name": "spf-dkim-dmarc",
+  "should_trigger": [
+    "set up SPF DKIM and DMARC for example.com",
+    "check the email DNS records for our sending domain",
+    "I get SPF permerror too many DNS lookups",
+    "what DMARC record should I publish",
+    "our email tool asks me to add CNAME records for authentication, help"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "here are 30 DMARC XML reports, who is sending as us",
+      "better_skill": "dmarc-report-analysis"
+    },
+    {
+      "phrase": "how many emails a day can I send from a new domain",
+      "better_skill": "email-warmup"
+    },
+    {
+      "phrase": "point my domain's DNS at my new web host",
+      "better_skill": "none in this repo"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-performance-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are last month's numbers. Newsletter A: sent 20,000, delivered 19,700, opens 9,850, clicks 590, orders 41, revenue 3,280, unsubscribes 38, hard bounces 180, complaints 31. Sale email B: sent 20,400, delivered 20,150, opens 8,060, clicks 1,010, orders 122, revenue 9,150, unsubscribes 96, hard bounces 60, complaints 12. My boss says A did better because it had a 50 percent open rate. Did it?",
+      "expected_output": "A verdict that B did better on clicks and revenue, a health table that flags A's complaints, and decisions.",
+      "assertions": [
+        "Says B did better, on click rate and revenue per recipient",
+        "Explains that open rate is unreliable as proof",
+        "Works out revenue per recipient or click rate for both from the numbers given",
+        "Flags Newsletter A's complaint rate, about 0.16 percent, as above the 0.1 percent line",
+        "Notes that a sale email and a newsletter are different kinds of email and should be compared with their own past",
+        "Invents no outside benchmark"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-copywriting",
+  "should_trigger": [
+    "write a promotional email for our summer sale",
+    "rewrite this email so it sounds less like AI",
+    "write a product launch announcement email",
+    "make this email shorter and punchier",
+    "should this be a plain text email or a designed one"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "give me 10 subject lines for this email",
+      "better_skill": "email-subject-lines"
+    },
+    {
+      "phrase": "write the landing page copy for the sale",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "write a 5 email welcome series",
+      "better_skill": "welcome-email-sequence"
+    }
+  ]
+}

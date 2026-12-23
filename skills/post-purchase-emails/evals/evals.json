@@ -1,0 +1,19 @@
+{
+  "skill_name": "post-purchase-emails",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan the emails after a purchase for a store that sells protein powder. A tub lasts about 30 days. Delivery takes 2 to 4 days. Reviews are collected on our own site. At the moment buyers get an order confirmation and a review request on the day the order ships.",
+      "expected_output": "A flow table timed from delivery, full drafts, a reorder reminder tied to the 30 day cycle and review rules.",
+      "assertions": [
+        "Moves the review request to after the buyer has had time to use the product",
+        "Adds a reorder reminder shortly before the tub runs out, around day 25 to 30",
+        "Asks every buyer for a review, not only happy ones",
+        "Routes unhappy buyers to support before the review form",
+        "Separates the transactional order emails from marketing emails",
+        "Checks for a recent reorder before sending the reminder"
+      ],
+      "files": []
+    }
+  ]
+}

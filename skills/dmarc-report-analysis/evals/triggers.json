@@ -1,0 +1,24 @@
+{
+  "skill_name": "dmarc-report-analysis",
+  "should_trigger": [
+    "can you read these DMARC aggregate reports",
+    "I have a folder of DMARC xml files from Google and Yahoo, summarise them",
+    "who is sending email as our domain",
+    "are we ready to move DMARC to p=reject",
+    "explain this DMARC report zip that arrived at our rua address"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "what is DMARC and how do I add the record",
+      "better_skill": "spf-dkim-dmarc"
+    },
+    {
+      "phrase": "write the monthly email performance report",
+      "better_skill": "email-performance-report"
+    },
+    {
+      "phrase": "parse this sitemap XML file",
+      "better_skill": "none in this repo"
+    }
+  ]
+}

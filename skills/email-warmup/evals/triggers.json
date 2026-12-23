@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-warmup",
+  "should_trigger": [
+    "how do I warm up a new sending domain",
+    "give me an IP warm up schedule for 50,000 emails a day",
+    "we are moving from Mailchimp to Klaviyo, how do we avoid the spam folder",
+    "how many emails per day can I send from a new domain",
+    "do we need a dedicated IP"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "clean my email list before the send",
+      "better_skill": "email-list-hygiene"
+    },
+    {
+      "phrase": "write a re engagement series for inactive subscribers",
+      "better_skill": "win-back-emails"
+    },
+    {
+      "phrase": "how do I warm up leads before a sales call",
+      "better_skill": "lead-nurture-emails"
+    }
+  ]
+}

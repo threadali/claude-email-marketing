@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-qa",
+  "should_trigger": [
+    "check this email before I send it",
+    "pre send checklist for our campaign",
+    "why does Gmail clip my email",
+    "the email looks broken in Outlook dark mode",
+    "we sent an email with the wrong link, what do we do now"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "QA our website checkout flow",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "rewrite this email to be more persuasive",
+      "better_skill": "email-copywriting"
+    },
+    {
+      "phrase": "check if our domain has DKIM",
+      "better_skill": "spf-dkim-dmarc"
+    }
+  ]
+}

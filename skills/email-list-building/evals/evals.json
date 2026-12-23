@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-list-building",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a garden centre with a website that gets 9,000 visits a month and about 25 newsletter sign ups. The only form is in the footer and says 'Subscribe to our newsletter'. We also have a busy shop. How do we get more subscribers who actually buy?",
+      "expected_output": "An entrance table, a specific offer line, a placement plan for the site and the shop, the form and consent wording, and what to measure.",
+      "assertions": [
+        "Rewrites the offer into a specific promise instead of 'subscribe to our newsletter'",
+        "Adds placements beyond the footer, such as a timed popup, checkout and the shop itself",
+        "Gives an in shop method where the customer enters their own address",
+        "Uses an unticked consent box and says what they will get",
+        "Hands off to a welcome email within minutes",
+        "Judges sources by what subscribers do in their first month, not by count alone"
+      ],
+      "files": []
+    }
+  ]
+}

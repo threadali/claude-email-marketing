@@ -1,0 +1,24 @@
+{
+  "skill_name": "abandoned-cart-emails",
+  "should_trigger": [
+    "write abandoned cart emails for my store",
+    "how many cart recovery emails should I send and when",
+    "should I offer a discount in the abandoned cart email",
+    "set up a browse abandonment email flow",
+    "checkout abandonment email sequence for WooCommerce"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "why do people abandon our checkout page",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "emails to send after someone buys",
+      "better_skill": "post-purchase-emails"
+    },
+    {
+      "phrase": "win back customers who have not ordered in a year",
+      "better_skill": "win-back-emails"
+    }
+  ]
+}

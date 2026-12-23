@@ -1,0 +1,24 @@
+{
+  "skill_name": "welcome-email-sequence",
+  "should_trigger": [
+    "write a welcome email series for new subscribers",
+    "what should I send after someone signs up for my newsletter",
+    "write the email that delivers the 10 percent off code after sign up",
+    "our welcome flow gets opens but no sales, fix it",
+    "new subscriber email sequence for a skincare brand"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "onboarding emails for our SaaS free trial",
+      "better_skill": "onboarding-emails"
+    },
+    {
+      "phrase": "write a welcome message for our website home page",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "follow up sequence after someone downloads our B2B whitepaper",
+      "better_skill": "lead-nurture-emails"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "lead-nurture-emails",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are an accounting firm for dentists. People download our guide 'Seven tax mistakes dental practices make'. Then nothing happens. Sales cycle is about two months. We have two case studies we are allowed to share. Write the nurture sequence that leads to a 20 minute call.",
+      "expected_output": "A six email sequence ordered by the buyer's questions, full drafts, hand off signals for a person and the long nurture plan.",
+      "assertions": [
+        "Email 1 delivers the guide and nothing else",
+        "Orders the emails by the reader's questions, ending with a small ask for the 20 minute call",
+        "Uses the two case studies and marks their details as placeholders instead of inventing results",
+        "Stops the sequence when the lead replies or books",
+        "Lists the signals that tell a person to follow up",
+        "Keeps an unsubscribe link even in plain text style"
+      ],
+      "files": []
+    }
+  ]
+}

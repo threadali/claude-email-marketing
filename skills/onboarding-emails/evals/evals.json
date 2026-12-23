@@ -1,0 +1,19 @@
+{
+  "skill_name": "onboarding-emails",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write onboarding emails for Tally Board, a kanban tool for small agencies. 14 day free trial, no card needed. Users who create a board and invite one teammate in the first three days almost always convert. Only 22 percent do. Our email tool can see sign up, board created, teammate invited and last login.",
+      "expected_output": "The activation moment, a behaviour triggered sequence table with skip conditions, full drafts and what to measure.",
+      "assertions": [
+        "Names creating a board and inviting a teammate as the activation moment",
+        "Triggers emails on what the user has not done and skips them when the step is done",
+        "Includes trial ending emails that say what happens at the end",
+        "Keeps one action per email with a link into the product",
+        "Uses only the four events the tool can see",
+        "Does not promise a conversion rate"
+      ],
+      "files": []
+    }
+  ]
+}

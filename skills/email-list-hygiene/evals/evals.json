@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-list-hygiene",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have 48,000 subscribers and send weekly. 9,500 have not opened or clicked in over a year. Last send had a 2.6 percent hard bounce rate. A partner has offered us their list of 20,000 'similar customers' to add. What should we do with the list?",
+      "expected_output": "A removal plan with counts, a sunset policy for a weekly sender, entrance fixes and a clear no on the partner list.",
+      "assertions": [
+        "Says not to add or mail the partner's list",
+        "Treats the 9,500 silent contacts as sunset candidates, with a win back or suppression, not regular campaigns",
+        "Gives a sunset rule that fits a weekly sender",
+        "Says hard bounces are suppressed at once and that 2.6 percent is too high",
+        "Says the list will get smaller and that this is intended",
+        "Offers the list check script for an export"
+      ],
+      "files": []
+    }
+  ]
+}

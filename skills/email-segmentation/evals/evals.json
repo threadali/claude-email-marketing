@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-segmentation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell pet food online, 14,000 customers, about 40 percent on repeat orders. Right now every email goes to everyone, including the weekly discount. I can export orders from Shopify. How should we segment?",
+      "expected_output": "A small set of segments with exact definitions and what each gets, the RFM script offered for the export, and leave out rules.",
+      "assertions": [
+        "Starts with engagement tiers and adds purchase based segments",
+        "Offers or runs the RFM script on the orders export",
+        "Says to set recency bands to the reorder cycle of pet food",
+        "Stops sending the weekly discount to customers who buy without one",
+        "Keeps the number of segments small and gives each a different treatment",
+        "Gives rules for who is left out of each send"
+      ],
+      "files": []
+    }
+  ]
+}

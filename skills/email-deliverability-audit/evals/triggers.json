@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-deliverability-audit",
+  "should_trigger": [
+    "why are my emails going to spam",
+    "our opens and clicks fell by half on every send this month, can you audit our deliverability",
+    "Gmail is blocking our emails with a 550 5.7.26 error",
+    "can you check our email deliverability before the Black Friday send",
+    "newsletters land in junk in Outlook but fine in Gmail, what is wrong"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "set up DKIM for our new domain",
+      "better_skill": "spf-dkim-dmarc"
+    },
+    {
+      "phrase": "write a welcome email for new subscribers",
+      "better_skill": "welcome-email-sequence"
+    },
+    {
+      "phrase": "my Facebook ads are not delivering",
+      "better_skill": "none in this repo"
+    }
+  ]
+}

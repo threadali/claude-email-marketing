@@ -1,0 +1,19 @@
+{
+  "skill_name": "newsletter-writing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft this month's newsletter for our bike shop from these notes. 1) Workshop log: 86 punctures fixed in October against 41 in September, 52 riders said they use the canal path, hedges were cut there on 2 October. 2) We now stock tyre liners at 12.00 a pair. 3) Winter opening hours start 1 November, closing at 5 pm instead of 6 pm. 4) Someone told me the council might resurface the canal path next year, not confirmed. 5) I think cycling is just really great for everyone.",
+      "expected_output": "An issue in the four part item shape with a subject line and preview text, the rumour labelled, the filler dropped and a cut check.",
+      "assertions": [
+        "Opens with the strongest item and has no greeting or sign off paragraph",
+        "Writes each item with a finding, the proof, an action and a source",
+        "Labels the resurfacing item as a rumour or unproven",
+        "Drops or flags note 5 as holding no fact",
+        "Does not add numbers or sources that were not in the notes",
+        "Hands it over as a draft with a subject line and preview text"
+      ],
+      "files": []
+    }
+  ]
+}

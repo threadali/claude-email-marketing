@@ -1,0 +1,24 @@
+{
+  "skill_name": "onboarding-emails",
+  "should_trigger": [
+    "write onboarding emails for our SaaS",
+    "trial ending email that gets people to upgrade",
+    "users sign up and never come back, what emails should we send",
+    "activation email sequence for a project management app",
+    "emails for a 14 day free trial"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "welcome series for newsletter subscribers",
+      "better_skill": "welcome-email-sequence"
+    },
+    {
+      "phrase": "write the onboarding checklist text inside our app",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "email customers whose subscription was cancelled six months ago",
+      "better_skill": "win-back-emails"
+    }
+  ]
+}

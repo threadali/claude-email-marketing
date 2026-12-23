@@ -1,12 +1,13 @@
 {
   "name": "inbox-ready-email",
-  "description": "Land in the inbox with Claude email marketing skills and agents for deliverability, SPF DKIM and DMARC, lifecycle flows, newsletters and segmentation.",
-  "version": "0.1.0",
+  "description": "Claude email marketing skills and agents that get your emails to the inbox and get them read. Email deliverability audits, SPF, DKIM and DMARC setup, DMARC report analysis, domain warm up, list cleaning, welcome, abandoned cart, onboarding, post purchase, lead nurture and win back flows, newsletters, subject lines, segmentation and reporting, with six tools that run on plain Python. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
   "repository": "https://github.com/threadali/inbox-ready-email-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["email marketing", "email deliverability", "claude skills", "spf", "dkim", "dmarc", "dmarc report", "email warm up", "list cleaning", "welcome email", "abandoned cart emails", "onboarding emails", "win back emails", "lead nurture", "newsletter", "subject lines", "email segmentation", "rfm", "klaviyo", "mailchimp"]
 }

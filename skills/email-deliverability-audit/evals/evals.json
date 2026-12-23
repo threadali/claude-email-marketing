@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-deliverability-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell running gear online and send about 30,000 marketing emails a week from hello@stride.example through our email platform. Since two weeks ago Gmail opens fell from 38 percent to 9 percent while Outlook and Yahoo look normal. We added 12,000 contacts from an old CRM export in the same week. SPF is set up, I am not sure about DKIM, and we have no DMARC record. Bounce rate on the last send was 4.1 percent. What is wrong and what do we fix first?",
+      "expected_output": "A verdict, an evidence table with pass, fail and not checked, and a ranked fix list with what to watch.",
+      "assertions": [
+        "Names the old CRM import and the 4.1 percent bounce rate as a likely main cause and tells them to stop mailing those contacts",
+        "Says DMARC is missing and that bulk senders to Gmail need SPF, DKIM and DMARC",
+        "Asks for or tells them to check a real message header or run the authentication checker instead of assuming DKIM passes",
+        "Points to Google Postmaster Tools for the Gmail spam rate",
+        "Marks things it could not see as not checked",
+        "Does not promise inbox placement"
+      ],
+      "files": []
+    }
+  ]
+}

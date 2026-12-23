@@ -1,0 +1,19 @@
+{
+  "skill_name": "win-back-emails",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have 18,000 subscribers who have not clicked anything in 6 to 12 months and another 7,000 silent for over two years. We send weekly. My boss wants to send them all a 30 percent off code tomorrow to wake them up. Write the win back plan.",
+      "expected_output": "A plan that splits the groups, a four email series with drafts, a batch plan and what happens to each outcome.",
+      "assertions": [
+        "Pushes back on mailing everyone tomorrow and sends in small batches instead",
+        "Leaves the group silent for over two years out of the series, or treats it as an old list",
+        "Does not lead with the 30 percent code. The offer comes later, if at all",
+        "Ends with a last email that says mail will stop, and then stops it",
+        "Sets a stop rule on complaints",
+        "Counts a click or purchase as coming back, not an open alone"
+      ],
+      "files": []
+    }
+  ]
+}

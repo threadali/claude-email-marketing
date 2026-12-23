@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-performance-report",
+  "should_trigger": [
+    "analyse last month's email campaign results",
+    "what is a good click rate for email",
+    "write our monthly email marketing report",
+    "how do I measure email now that Apple hides opens",
+    "which email metrics actually matter"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "report on our Google Ads performance",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "why are our emails going to spam",
+      "better_skill": "email-deliverability-audit"
+    },
+    {
+      "phrase": "read these DMARC XML reports",
+      "better_skill": "dmarc-report-analysis"
+    }
+  ]
+}

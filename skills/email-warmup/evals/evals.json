@@ -1,0 +1,19 @@
+{
+  "skill_name": "email-warmup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are moving a 60,000 contact list from Mailchimp to Klaviyo and switching to a new subdomain, news.stride.example. We send two campaigns a week to everyone. 14,000 people clicked in the last 30 days and 31,000 in the last 90. Sale starts in five weeks. Give me the plan.",
+      "expected_output": "What needs warming, a day by day schedule from the script, the audience per phase, stop rules and the migration checklist.",
+      "assertions": [
+        "Says the new subdomain needs a warm up even on a shared IP pool",
+        "Gives a day by day volume schedule that starts small and grows, from the script or matching its rules",
+        "Starts with the most engaged contacts and widens later",
+        "Tells them to export and import unsubscribes, bounces and complaints before the first send",
+        "Gives stop rules based on bounces, complaints or deferrals",
+        "Checks the schedule against the sale date"
+      ],
+      "files": []
+    }
+  ]
+}

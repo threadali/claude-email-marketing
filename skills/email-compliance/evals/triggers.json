@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-compliance",
+  "should_trigger": [
+    "is this email CAN-SPAM compliant",
+    "can I email people who gave me their business card",
+    "what needs to be in the email footer by law",
+    "how do I add the one click unsubscribe header Gmail requires",
+    "do I need double opt in under GDPR"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a privacy policy for my website",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "set up DMARC so Gmail accepts our mail",
+      "better_skill": "spf-dkim-dmarc"
+    },
+    {
+      "phrase": "how do I get more newsletter sign ups",
+      "better_skill": "email-list-building"
+    }
+  ]
+}

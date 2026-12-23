@@ -1,0 +1,24 @@
+{
+  "skill_name": "post-purchase-emails",
+  "should_trigger": [
+    "post purchase email flow for my store",
+    "write a review request email",
+    "when should I ask customers for a review",
+    "replenishment reminder emails for a coffee subscription",
+    "how do I get more repeat purchases with email"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "abandoned checkout reminders",
+      "better_skill": "abandoned-cart-emails"
+    },
+    {
+      "phrase": "write the text for our order confirmation page",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "customers who stopped buying a year ago",
+      "better_skill": "win-back-emails"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "inbox-ready-email",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude email marketing skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "inbox-ready-email",
+      "source": "./",
+      "description": "Claude email marketing skills and agents that get your emails to the inbox and get them read. Email deliverability audits, SPF, DKIM and DMARC setup, DMARC report analysis, domain warm up, list cleaning, welcome, abandoned cart, onboarding, post purchase, lead nurture and win back flows, newsletters, subject lines, segmentation and reporting, with six tools that run on plain Python. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["email marketing", "email deliverability", "claude skills", "spf", "dkim", "dmarc", "dmarc report", "email warm up", "list cleaning", "welcome email", "abandoned cart emails", "onboarding emails", "win back emails", "lead nurture", "newsletter", "subject lines", "email segmentation", "rfm", "klaviyo", "mailchimp"]
+    }
+  ]
+}

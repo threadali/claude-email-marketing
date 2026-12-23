@@ -1,0 +1,24 @@
+{
+  "skill_name": "email-subject-lines",
+  "should_trigger": [
+    "give me subject lines for this email",
+    "write better preview text for this campaign",
+    "how long should an email subject line be",
+    "should I use emojis in subject lines",
+    "how do I A/B test subject lines"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write headlines for my landing page",
+      "better_skill": "none in this repo"
+    },
+    {
+      "phrase": "write the whole sale email",
+      "better_skill": "email-copywriting"
+    },
+    {
+      "phrase": "all our emails started getting fewer opens and clicks this month, why",
+      "better_skill": "email-deliverability-audit"
+    }
+  ]
+}
