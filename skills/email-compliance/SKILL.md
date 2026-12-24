@@ -9,7 +9,7 @@ metadata:
 
 Two kinds of rules decide whether you may send an email. Laws, which depend on where the reader lives, and mailbox provider rules, which apply everywhere. This skill checks both and returns the gaps in order of risk. It is a working check, not legal advice.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. Where the readers live. The reader's country sets the law, not the sender's.

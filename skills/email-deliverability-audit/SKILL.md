@@ -9,7 +9,7 @@ metadata:
 
 Mail lands in spam for a small number of reasons, and they have an order. This skill checks them in that order, shows the evidence for each, and returns a ranked fix list instead of a page of tips.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The sending domain, the exact From address, and every tool that sends as that domain. Email platform, store, CRM, help desk, invoices, the team's own mailboxes.

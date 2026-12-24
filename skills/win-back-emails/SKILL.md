@@ -9,7 +9,7 @@ metadata:
 
 Some people who went quiet will come back if you give them a reason. Most will not, and continuing to mail them hurts delivery to everyone else. This skill writes the series that finds out which is which, and then makes sure the mail really stops.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. Which group this is. Subscribers who stopped engaging, customers who stopped buying, or cancelled accounts.

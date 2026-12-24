@@ -9,7 +9,7 @@ metadata:
 
 An email gets a few seconds. The reader sees who it is from, the subject and one line, and decides. This skill writes one campaign email around a single action, cuts everything that does not help the reader take it, and removes the phrases that make mail sound machine made.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. Who gets it and what they already know. New subscribers, past buyers, everyone.

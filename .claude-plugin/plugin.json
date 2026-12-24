@@ -6,8 +6,8 @@
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
-  "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
-  "repository": "https://github.com/threadali/inbox-ready-email-claude-skills",
+  "homepage": "https://github.com/threadali/claude-email-marketing",
+  "repository": "https://github.com/threadali/claude-email-marketing",
   "license": "MIT",
   "keywords": ["email marketing", "email deliverability", "claude skills", "spf", "dkim", "dmarc", "dmarc report", "email warm up", "list cleaning", "welcome email", "abandoned cart emails", "onboarding emails", "win back emails", "lead nurture", "newsletter", "subject lines", "email segmentation", "rfm", "klaviyo", "mailchimp"]
 }

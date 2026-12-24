@@ -9,7 +9,7 @@ metadata:
 
 The cheapest sale is the second one to a customer who was happy with the first. Most stores send an order confirmation and then nothing until the next promotion. This skill plans what goes out between the order and the reorder, and writes each email.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. What is sold and how long it takes to arrive.

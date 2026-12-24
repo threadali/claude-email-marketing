@@ -9,7 +9,7 @@ metadata:
 
 A new subscriber is as interested today as they will ever be. The welcome sequence keeps the promise that got them to sign up, shows them why you are worth reading, and asks for one thing. This skill plans the sequence and writes every email.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. What they signed up for and what they were promised. A discount, a guide, a newsletter.

@@ -5,7 +5,7 @@
     "url": "https://rankarrow.com"
   },
   "metadata": {
-    "description": "Claude email marketing skills and agents by Rank Arrow"
+    "description": "Claude email marketing skills and agents by Ali Sheikh"
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
         "name": "Ali Sheikh",
         "url": "https://rankarrow.com"
       },
-      "homepage": "https://github.com/threadali/inbox-ready-email-claude-skills",
+      "homepage": "https://github.com/threadali/claude-email-marketing",
       "license": "MIT",
       "category": "marketing",
       "keywords": ["email marketing", "email deliverability", "claude skills", "spf", "dkim", "dmarc", "dmarc report", "email warm up", "list cleaning", "welcome email", "abandoned cart emails", "onboarding emails", "win back emails", "lead nurture", "newsletter", "subject lines", "email segmentation", "rfm", "klaviyo", "mailchimp"]

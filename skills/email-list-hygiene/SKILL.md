@@ -9,7 +9,7 @@ metadata:
 
 A list decays every month. People change jobs, abandon mailboxes and lose interest, and mailbox providers judge you by how the whole list reacts. This skill finds what to remove, sets the rules that keep it clean, and is honest that the list will get smaller.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. Where each part of the list came from. Site forms, checkout, events, imports, giveaways, anything bought.

@@ -9,7 +9,7 @@ metadata:
 
 Most email programs send campaigns when someone remembers and have two half built automations. This skill maps what the business should be sending at each stage of a customer's life, compares that with what exists, and returns a build order that fits the hours the team really has.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. The business type and the action that counts. A purchase, a booked call, a trial that turns paid.

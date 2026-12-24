@@ -26,7 +26,7 @@ Claude email marketing skills for Claude Code that get your emails to the inbox 
 In Claude Code run
 
 ```
-/plugin marketplace add threadali/inbox-ready-email-claude-skills
+/plugin marketplace add threadali/claude-email-marketing
 /plugin install inbox-ready-email@inbox-ready-email
 ```
 
@@ -35,10 +35,10 @@ Then just ask. "Why are my emails going to spam", "Check SPF, DKIM and DMARC for
 Prefer plain files? Copy the skills and agents into your Claude folder instead.
 
 ```
-git clone https://github.com/threadali/inbox-ready-email-claude-skills
+git clone https://github.com/threadali/claude-email-marketing
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r inbox-ready-email-claude-skills/skills/* ~/.claude/skills/
-cp inbox-ready-email-claude-skills/agents/*.md ~/.claude/agents/
+cp -r claude-email-marketing/skills/* ~/.claude/skills/
+cp claude-email-marketing/agents/*.md ~/.claude/agents/
 ```
 
 ## The 20 email marketing skills
@@ -243,31 +243,31 @@ The scripts read your CSV and HTML files on your own machine and send nothing ou
 
 Yes. The skills are MIT licensed. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
-| [Page One](https://github.com/threadali/page-one-seo-claude-skills) | SEO from first audit to page one |
-| [Answerable](https://github.com/threadali/answerable-aeo-claude-skills) | AEO and getting named in AI answers |
-| [Click Magnet](https://github.com/threadali/click-magnet-ads-claude-skills) | Paid ads |
-| [Converted](https://github.com/threadali/converted-cro-claude-skills) | CRO, landing pages, popups and A/B tests |
-| [Human Touch](https://github.com/threadali/human-touch-copywriting-claude-skills) | Copywriting that reads like a person |
-| [Measured](https://github.com/threadali/measured-analytics-claude-skills) | Analytics and conversion tracking |
-| [Fast Lane](https://github.com/threadali/fast-lane-performance-claude-skills) | Web performance and Core Web Vitals |
-| [Pixel Perfect](https://github.com/threadali/pixel-perfect-design-claude-skills) | Design |
-| [Ship It](https://github.com/threadali/ship-it-webdev-claude-skills) | Web development |
-| [Feed Worthy](https://github.com/threadali/feed-worthy-social-claude-skills) | Social media content |
-| [Press Worthy](https://github.com/threadali/press-worthy-pr-claude-skills) | Digital PR and earned coverage |
-| [Pipeline Full](https://github.com/threadali/pipeline-full-sales-claude-skills) | Sales and outreach |
-| [Scroll Stopper](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video |
-| [SEO Agency Autopilot](https://github.com/threadali/seo-agency-autopilot-claude-skills) | Running an SEO agency day to day |
-| [Locked Down](https://github.com/threadali/locked-down-security-claude-skills) | Security |
+| [Page One](https://github.com/threadali/claude-seo-skills) | SEO from first audit to page one |
+| [Answerable](https://github.com/threadali/claude-aeo) | AEO and getting named in AI answers |
+| [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
+| [Converted](https://github.com/threadali/claude-cro) | CRO, landing pages, popups and A/B tests |
+| [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
+| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and conversion tracking |
+| [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
+| [Pixel Perfect](https://github.com/threadali/claude-design-skills) | Design |
+| [Ship It](https://github.com/threadali/claude-web-dev) | Web development |
+| [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
+| [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
+| [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Sales and outreach |
+| [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video |
+| [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency day to day |
+| [Locked Down](https://github.com/threadali/claude-website-security) | Security |
 
 ## Why I built this
 
-I run an SEO and marketing agency. The email problems clients bring us are rarely about clever copy. Mail does not arrive, nobody has cleaned the list in years and the flows were never built. This set works through the checks and plans in that order. I wanted Claude to do the same every time and to say plainly when it has not seen something.
+I run an SEO and marketing agency. Email problems are rarely about clever copy. Mail does not arrive, nobody has cleaned the list in years and the flows were never built. This set works through the checks and plans in that order. I wanted Claude to do the same every time and to say plainly when it has not seen something.
 
 ## Contributing
 
@@ -275,6 +275,6 @@ Ideas and fixes are welcome as issues or pull requests. Run `python scripts/vali
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)

@@ -9,7 +9,7 @@ metadata:
 
 A lead who downloaded a guide has a question in mind, and it is not "can I have a demo". This skill orders the emails by the questions a buyer asks on the way to a decision, so each one earns the next, and ends with a small ask instead of a hard sell.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. What you sell, to whom, and how long a sale usually takes.

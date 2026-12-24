@@ -9,7 +9,7 @@ metadata:
 
 A mailbox provider trusts a sender it has seen behave well over time. A new domain or IP has no history, so full volume on day one looks like a spammer who just moved in. This skill decides what needs warming, builds the ramp, and sets the rules for when to slow down.
 
-**Source.** Written by Ali Sheikh, [Rank Arrow](https://rankarrow.com).
+**Source.** Written by [Ali Sheikh](https://rankarrow.com).
 
 ## Before you start (restate in five lines)
 1. What is new. A domain, a subdomain, a dedicated IP, a platform, or a restart after a pause.
